@@ -10,7 +10,7 @@ Prompts AI Lab is an AI evaluation initiative by Prompts, s. r. o., focused on p
 
 | Benchmark | Snapshot | Models | Tasks | Outputs | Results |
 | --- | --- | ---: | ---: | ---: | --- |
-| Code | 2026-12-07 | 55 | 5 | 280 | [Model summary CSV](benchmarks/code/2026-12-07-model-summary.csv) |
+| Code | 2026-12-07 | 55 | 5 | 280 | [Model summary CSV](benchmarks/code/2026-12-07-model-summary.csv) · source revalidation pending |
 | Images | 2026-12-10 | 13 | 10 | 130 | [Leaderboard CSV](benchmarks/images/2026-12-10-leaderboard.csv) |
 
 ### AI Coding Benchmark
@@ -41,6 +41,7 @@ The internal evaluation framework, orchestration workflows, proprietary implemen
 Benchmark results represent specific model versions, tasks and evaluation conditions. Single-attempt results should not be interpreted as universal measurements of model reliability or overall model capabilities.
 
 - [Public methodology overview](METHODOLOGY.md)
+- [Data provenance and validation](DATA_VALIDATION.md)
 - [Update history](CHANGELOG.md)
 - [Citation metadata](CITATION.cff)
 - [Copyright and usage notice](NOTICE.md)
