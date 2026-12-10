@@ -1,0 +1,36 @@
+# Data provenance and validation
+
+Last review: 2026-12-10.
+
+This repository contains dated, aggregate benchmark snapshots. It is not a complete reproduction package or a live API.
+
+| Snapshot | Source | Validation status |
+| --- | --- | --- |
+| [Images, 2026-12-10](benchmarks/images/2026-12-10-leaderboard.csv) | [Published aggregate table](https://prompts.sk/ai-lab/images.html?sort=score) | All 13 model rows cross-checked against the published table; no discrepancies found. |
+| [Code, 2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) | [AI Lab](https://prompts.sk/ai-lab/) | Internal consistency checked; original source table could not be retrieved again during this review. Independent source revalidation is pending. |
+| [Earlier Code extract](benchmarks/code/2026-12-10-selected-results.csv) | [English model leaderboard](https://prompts.sk/en/ai-lab/models.html) | Legacy partial extract; source revalidation pending. Not recommended for combined analysis. |
+
+## Images checks
+
+- 13 unique models across 12 providers.
+- All model labels, release dates, scores, requirement points, counts, reported costs, times and resolutions match the published aggregate table at the displayed precision.
+- 130 returned images from 130 requests; 10 tasks per model.
+- Sum of displayed model-level total costs: USD 7.19.
+- Release dates are source-reported rather than independently confirmed with model providers.
+
+## Code checks
+
+- 55 unique model rows and consistent CSV structure.
+- Sum of output counts: 280; first-attempt functional outputs: 201 (71.79%, rounded to 72%).
+- Functional counts do not exceed output counts; technical and UX scores are within 0–100.
+- Chess check counts do not exceed their denominators; missing values are retained.
+- These checks establish internal consistency only, not a fresh match against the original published source.
+
+## Publication practice
+
+- Preserve dated snapshots; do not silently overwrite prior results with newer model versions or pricing.
+- Record the original source, snapshot date, metric definitions, units and any known limitations.
+- Keep estimates distinct from reported request costs.
+- Review new exports against the source before release.
+- Exclude internal prompts, complete cookbooks, proprietary evaluation code, raw execution traces, credentials, infrastructure configuration and unpublished customer data.
+- No general open-data license is granted; see [NOTICE.md](NOTICE.md).
