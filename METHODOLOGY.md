@@ -4,15 +4,15 @@ Prompts AI Lab compares AI model outputs under defined tasks and evaluation cond
 
 ## Coding
 
-Models receive identical zero-shot tasks. First-attempt outputs are published without manual modification; separately labelled fixes are not equivalent to first-attempt success. Evaluation considers task requirements, whether outputs load, technical quality, usability, cost and generation time.
+Models receive common zero-shot tasks. First-attempt outputs are retained without manual modification; separately labelled fixes are not equivalent to first-attempt success. Published aggregates distinguish functional results, automated technical quality, UX, estimated cost and chess rule checks where available.
 
-Public methodology: https://prompts.sk/en/ai-lab/method.html
+Public methodology: https://prompts.sk/ai-lab/method.html
 
 ## Images
 
-The image benchmark compares models on common tasks and reports selected quality, cost and time metrics. See the live image benchmark and its methodology for task-specific definitions.
+Models receive the same image generation or editing task with one attempt per model and task. The public benchmark reports task adherence, cost, generation time and image resolution. Two AI reviewers evaluate requirement fulfilment, with human approval; subjective visitor preferences are evaluated separately.
 
-- Gallery: https://prompts.sk/ai-lab/images.html
+- Gallery: https://prompts.sk/ai-lab/images.html?sort=score
 - Leaderboard: https://prompts.sk/ai-lab/images-models.html
 - Methodology: https://prompts.sk/ai-lab/images-method.html
 
@@ -20,9 +20,10 @@ The image benchmark compares models on common tasks and reports selected quality
 
 - Results are task-, version- and configuration-specific, not universal model rankings.
 - Single-attempt evaluations do not establish population-level reliability or statistical significance.
-- Costs depend on provider pricing, configuration and measurement date; estimates are labelled where applicable.
+- Code costs are estimates from the source; image costs are reported request costs.
 - Coding and image scores are not directly comparable.
-- Archived selections may differ from the live leaderboard; incomplete extracts are explicitly labelled.
+- Archived snapshots preserve source dates and displayed precision; they may differ from live results.
 - AI-assisted evaluation may contain errors and subjective judgments.
+- Public aggregate data is not a fully reproducible benchmark package.
 
 The full cookbook, internal evaluator prompts, scoring implementation, application code and orchestration are outside this repository's scope.
