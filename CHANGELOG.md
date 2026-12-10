@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-10 — Pre-publication data review
+
+- Cross-checked all 13 Images rows against the public aggregate table.
+- Rechecked the Code CSV for internal consistency; documented the inability to retrieve its original source again.
+- Added data provenance and validation notes and linked them from the README files.
+- Added selected, snapshot-specific image benchmark findings.
+- Kept the repository private; no license or visibility changes.
+
 ## 2026-12-10 — Published aggregate snapshots
 
 - Archived all 55 rows of the Code model summary dated 2026-12-07 (201 functional outputs / 280 total).
