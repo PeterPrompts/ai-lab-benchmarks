@@ -1,0 +1,9 @@
+retrieved_on,model,provider,score,requirement_points,requirement_max,loads,load_total,total_cost_usd,cost_is_estimate,price_date,avg_time_seconds
+2026-12-10,Claude Fable 5.2,Anthropic,96,40,40,5,5,30.43,true,2026-11-13,1028
+2026-12-10,Claude Haiku 5.5,Anthropic,94,39.5,40,5,5,0.46,true,2026-10-06,822
+2026-12-10,GPT-6.1 Sol,OpenAI,93,39.5,40,5,5,1.08,false,2026-10-15,383
+2026-12-10,GPT-6 Astra,OpenAI,93,40,40,5,5,7.65,false,2026-10-15,476
+2026-12-10,Gemini 4 Neon,Google,91,37.5,40,5,5,3.47,false,2026-11-24,371
+2026-12-10,Qwen4 Max,Alibaba,90,37.5,40,5,5,1.30,false,2026-11-28,567
+2026-12-10,Gemini 4 Hydrogen,Google,90,37.5,40,5,5,1.38,false,2026-11-24,236
+2026-12-10,Grok 4.6,xAI,88,37.5,40,5,5,1.83,false,2026-10-18,946
