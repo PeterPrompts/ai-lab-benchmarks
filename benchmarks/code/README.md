@@ -8,6 +8,8 @@
 
 The source reports five tasks and 280 outputs, of which 201 were functional on the first attempt (72%, rounded). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 52 models with a chess perft result, 32 passed all six checks.
 
+**Validation note:** The archived CSV passed internal consistency checks on 2026-12-10; the original online table could not be retrieved again during this review. See [data provenance and validation](../../DATA_VALIDATION.md).
+
 ## Data dictionary
 
 | Column | Meaning |
