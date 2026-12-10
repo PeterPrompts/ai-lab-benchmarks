@@ -51,6 +51,7 @@ Benchmark results represent specific model versions, tasks and evaluation condit
 Prompts, s. r. o. is a Slovak technology company focused on applied artificial intelligence, AI consulting, automation and digital solutions.
 
 Website: https://prompts.sk  
+Hugging Face: [Prompts organization profile](https://huggingface.co/prompts-sk)  
 Contact: info@prompts.sk
 
 ## Copyright
