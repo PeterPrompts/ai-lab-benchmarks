@@ -1,15 +1,31 @@
 # AI image generation benchmark
 
-Prompts AI Lab evaluates image generation models on common tasks, including visual quality, adherence to instructions, text rendering and generation economics.
+## December 10, 2026 snapshot
 
-## December 2026 launch
+[Leaderboard CSV](2026-12-10-leaderboard.csv) contains all 13 model rows from the published aggregate table, retrieved on 2026-12-10.
 
-The repository's original project overview records 13 image models, 10 tasks and 130 image outputs for the December 10, 2026 snapshot. These are project-reported launch figures, not a separately validated dataset extract.
+The benchmark covers 13 models from 12 providers, ten common tasks, and 130 returned images. The reported aggregate cost is USD 7.19, which reconciles to the CSV. All 130 requests returned images; this does not establish that all task requirements were met.
 
-- [Interactive gallery](https://prompts.sk/ai-lab/images.html)
+- [Primary source and gallery](https://prompts.sk/ai-lab/images.html?sort=score)
 - [Live leaderboard](https://prompts.sk/ai-lab/images-models.html)
 - [Public methodology](https://prompts.sk/ai-lab/images-method.html)
 
-A dated CSV of model-level results will be added when a complete source export is available and validated. No scores are inferred from incomplete sources.
+## Data dictionary
 
-The full prompt cookbook, scoring prompts and image-generation workflows are not distributed here. Original image files are not included.
+| Column | Meaning |
+| --- | --- |
+| snapshot_date | Date stated in the source table |
+| model, provider | Published labels |
+| model_release_date | Release date displayed by the source, not separately verified against providers |
+| score | Displayed task adherence score, 0–100 |
+| requirement_points, requirement_max | Checklist points earned and available |
+| images_returned, requests | Counts of returned images and submitted requests |
+| avg_cost_usd_per_image | Mean reported request cost in USD |
+| total_cost_usd | Aggregate request cost in USD |
+| cost_usd_per_requirement_point | Displayed cost per checklist point, in USD |
+| avg_time_seconds | Mean request-to-image time in seconds |
+| avg_resolution_mpx | Mean image resolution in megapixels |
+
+Displayed values retain the source's precision and rounding. Each model receives a single attempt per task. The results are conditional on model configuration, provider and task mix; they do not establish universal reliability or aesthetic quality.
+
+The full prompt cookbook, scoring prompts, original images and internal workflows are not distributed here.
