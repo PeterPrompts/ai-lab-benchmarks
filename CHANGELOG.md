@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-10 — Published aggregate snapshots
+
+- Archived all 55 rows of the Code model summary dated 2026-12-07 (201 functional outputs / 280 total).
+- Archived all 13 rows of the Images leaderboard dated 2026-12-10 (130 images, USD 7.19 aggregate cost).
+- Added source links, data dictionaries, units and limitations.
+- Added direct dataset navigation to the root README.
+- Labelled the earlier partial coding extract as legacy and not revalidated during this update.
+- Clarified the distinction between estimated code costs and reported image request costs.
+
 ## 2026-12-10 — Research repository setup
 
 - Added public-facing methodology overview and interpretation limits.
