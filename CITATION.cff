@@ -1,0 +1,18 @@
+
+cff-version: 1.2.0
+message: "If you reference these benchmarks, please cite Prompts AI Lab."
+title: "Prompts AI Lab – AI Model Benchmarks"
+type: dataset
+authors:
+  - family-names: "Petruš"
+    given-names: "Peter"
+    affiliation: "Prompts, s. r. o."
+repository-code: "https://github.com/PeterPrompts/ai-lab-benchmarks"
+url: "https://prompts.sk/ai-lab/"
+keywords:
+  - artificial intelligence
+  - AI benchmarks
+  - model evaluation
+  - large language models
+  - image generation
+  - generative AI
