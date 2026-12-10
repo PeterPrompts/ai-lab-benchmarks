@@ -1,108 +1,59 @@
-# ai-lab-benchmarks
-Independent AI model benchmarks, real-world experiments and comparative research on coding, image generation, performance and cost efficiency by Prompts AI Lab.
-
-
 # Prompts AI Lab
 
 Independent AI Model Benchmarks & Applied AI Research
 
-Prompts AI Lab is an AI evaluation initiative by
-Prompts, s. r. o., focused on practical AI model
-capabilities, real-world performance, reliability,
-generation costs and output quality.
+Prompts AI Lab is an AI evaluation initiative by Prompts, s. r. o., focused on practical AI model capabilities, real-world performance, reliability, generation costs and output quality.
 
-Website: https://prompts.sk/ai-lab/
+**Live benchmark:** https://prompts.sk/ai-lab/
 
-## Research Areas
+## Published benchmark snapshots
+
+| Benchmark | Snapshot | Models | Tasks | Outputs | Results |
+| --- | --- | ---: | ---: | ---: | --- |
+| Code | 2026-12-07 | 55 | 5 | 280 | [Model summary CSV](benchmarks/code/2026-12-07-model-summary.csv) |
+| Images | 2026-12-10 | 13 | 10 | 130 | [Leaderboard CSV](benchmarks/images/2026-12-10-leaderboard.csv) |
 
 ### AI Coding Benchmark
 
-Evaluation of large language models using identical
-zero-shot tasks and single-attempt generation.
+Models complete common zero-shot tasks. The December 7 snapshot reports 201 of 280 outputs functional on the first attempt (72%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
 
-Published benchmark snapshot (December 7, 2026):
-
-- 55 AI models
-- 5 benchmark tasks
-- 280 published outputs
-- 72% first-attempt functional success rate
-
-Evaluation areas:
-
-- Functional correctness
-- Technical quality
-- User experience
-- Generation costs
-- Task-specific performance
-
-Explore the interactive benchmark:
-https://prompts.sk/ai-lab/
+- [Benchmark documentation and data definitions](benchmarks/code/README.md)
+- [Live interactive benchmark](https://prompts.sk/ai-lab/)
+- [Public methodology](https://prompts.sk/ai-lab/method.html)
 
 ### AI Image Generation Benchmark
 
-Comparative evaluation of image generation models
-using identical tasks.
+Models receive common image generation and editing tasks. The December 10 snapshot covers 13 models from 12 providers and 130 returned images, with a reported total generation cost of USD 7.19. Scores reflect task requirements rather than aesthetic preference.
 
-Published benchmark snapshot (December 10, 2026):
+- [Benchmark documentation and data definitions](benchmarks/images/README.md)
+- [Live image gallery](https://prompts.sk/ai-lab/images.html?sort=score)
+- [Live image model leaderboard](https://prompts.sk/ai-lab/images-models.html)
+- [Public image methodology](https://prompts.sk/ai-lab/images-method.html)
 
-- 13 AI image models
-- 10 benchmark tasks
-- 130 image outputs
+## Repository scope
 
-Evaluation areas:
+This repository archives selected research findings and published aggregate evaluation data. Prompts.sk remains the primary source for interactive results and the latest model comparisons.
 
-- Prompt adherence
-- Text rendering
-- Image generation and editing
-- Visual composition
-- Generation speed
-- Cost efficiency
+The internal evaluation framework, orchestration workflows, proprietary implementation, complete testing cookbook, source code and unpublished prompts are outside this repository's scope.
 
-Explore the image gallery:
-https://prompts.sk/ai-lab/images.html
+## Methodology and limitations
 
-Image model leaderboard:
-https://prompts.sk/ai-lab/images-models.html
+Benchmark results represent specific model versions, tasks and evaluation conditions. Single-attempt results should not be interpreted as universal measurements of model reliability or overall model capabilities.
 
-## Repository Scope
-
-This repository provides selected research findings,
-benchmark summaries and published evaluation data.
-
-The interactive AI Lab, internal evaluation
-framework, orchestration workflows, proprietary
-implementation and complete testing cookbook
-are not part of this repository.
-
-## Methodology and Limitations
-
-Benchmark results represent specific model versions,
-tasks and evaluation conditions.
-
-Single-attempt results should not be interpreted
-as universal measurements of model reliability
-or overall model capabilities.
-
-Public methodology:
-
-- Code: https://prompts.sk/ai-lab/method.html
-- Images: https://prompts.sk/ai-lab/images-method.html
+- [Public methodology overview](METHODOLOGY.md)
+- [Update history](CHANGELOG.md)
+- [Citation metadata](CITATION.cff)
+- [Copyright and usage notice](NOTICE.md)
 
 ## About Prompts
 
-Prompts, s. r. o. is a Slovak technology company
-focused on applied artificial intelligence,
-AI consulting, automation and digital solutions.
+Prompts, s. r. o. is a Slovak technology company focused on applied artificial intelligence, AI consulting, automation and digital solutions.
 
-Website: https://prompts.sk
+Website: https://prompts.sk  
 Contact: info@prompts.sk
 
 ## Copyright
 
 Copyright (c) 2026 Prompts, s. r. o.
 
-No open-source license is granted for proprietary
-software, evaluation frameworks or internal workflows.
-
-Third-party model outputs and materials may be
-subject to their respective terms and rights.
+No general open-source or open-data license is granted. Third-party model outputs and materials may be subject to their respective terms and rights. See [NOTICE.md](NOTICE.md).
