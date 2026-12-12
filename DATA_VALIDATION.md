@@ -1,13 +1,14 @@
 # Data provenance and validation
 
-Last review: 2026-12-10.
+Last review: 2026-12-12.
 
 This repository contains dated, aggregate benchmark snapshots. It is not a complete reproduction package or a live API.
 
 | Snapshot | Source | Validation status |
 | --- | --- | --- |
 | [Images, 2026-12-10](benchmarks/images/2026-12-10-leaderboard.csv) | [Published aggregate table](https://prompts.sk/ai-lab/images.html?sort=score) | All 13 model rows cross-checked against the published table; no discrepancies found. |
-| [Code, 2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) | [AI Lab](https://prompts.sk/ai-lab/) | Internal consistency checked; original source table could not be retrieved again during this review. Independent source revalidation is pending. |
+| [Code, 2026-12-12](benchmarks/code/2026-12-12-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard; all 56 rows checked against the leaderboard at the displayed precision. |
+| [Code, 2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) | [AI Lab](https://prompts.sk/ai-lab/) | Internal consistency checked on 2026-12-10; on 2026-12-12 all 55 rows matched the AI Lab source data for the same models at the displayed precision (rounding of a few cost values differs only in the last digit). |
 | [Earlier Code extract](benchmarks/code/2026-12-10-selected-results.csv) | [English model leaderboard](https://prompts.sk/en/ai-lab/models.html) | Legacy partial extract; source revalidation pending. Not recommended for combined analysis. |
 
 ## Images checks
@@ -18,7 +19,14 @@ This repository contains dated, aggregate benchmark snapshots. It is not a compl
 - Sum of displayed model-level total costs: USD 7.19.
 - Release dates are source-reported rather than independently confirmed with model providers.
 
-## Code checks
+## Code checks (2026-12-12)
+
+- 56 unique model rows and consistent CSV structure.
+- Sum of output counts: 285; first-attempt functional outputs: 206 (72.28%, rounded to 72%).
+- 53 models have a chess perft result; 33 of them passed all six checks.
+- Costs per output are computed from the total estimated cost divided by the number of outputs and rounded to two significant digits (two decimals at USD 1 and above).
+
+## Code checks (2026-12-07)
 
 - 55 unique model rows and consistent CSV structure.
 - Sum of output counts: 280; first-attempt functional outputs: 201 (71.79%, rounded to 72%).

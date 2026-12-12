@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-12 — Code snapshot update
+
+- Added the Code model summary dated 2026-12-12: 56 models, 206 functional outputs / 285 total.
+- New model: GPT-6.3 Astra (OpenAI, released 2026-12-11) – 5 of 5 outputs functional on the first attempt, chess perft 6 of 6.
+- Kept the 2026-12-07 snapshot unchanged and compared its 55 rows with the AI Lab source data; no discrepancies beyond the last digit of a few rounded costs.
+- Updated the README tables and data validation notes.
+
 ## 2026-12-10 — Pre-publication data review
 
 - Cross-checked all 13 Images rows against the public aggregate table.

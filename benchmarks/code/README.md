@@ -1,6 +1,14 @@
 # AI coding benchmark
 
-## December 7, 2026 snapshot
+## December 12, 2026 snapshot (current)
+
+- [Model summary CSV](2026-12-12-model-summary.csv): all 56 rows of the published aggregate model table, exported on 2026-12-12 from the AI Lab source data behind the live leaderboard.
+- Primary source: https://prompts.sk/ai-lab/models.html
+- Change since December 7: one new model, GPT-6.3 Astra (OpenAI, released 2026-12-11, run through the OpenAI API): 5 of 5 outputs functional on the first attempt, chess perft 6 of 6.
+
+The source reports five tasks and 285 outputs, of which 206 were functional on the first attempt (72%, rounded). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 53 models with a chess perft result, 33 passed all six checks.
+
+## December 7, 2026 snapshot (previous)
 
 - [Model summary CSV](2026-12-07-model-summary.csv): all 55 rows of the published aggregate model table, retrieved on 2026-12-10.
 - Primary source: https://prompts.sk/ai-lab/
@@ -8,7 +16,7 @@
 
 The source reports five tasks and 280 outputs, of which 201 were functional on the first attempt (72%, rounded). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 52 models with a chess perft result, 32 passed all six checks.
 
-**Validation note:** The archived CSV passed internal consistency checks on 2026-12-10; the original online table could not be retrieved again during this review. See [data provenance and validation](../../DATA_VALIDATION.md).
+**Validation note:** The archived CSV passed internal consistency checks on 2026-12-10. On 2026-12-12 its 55 rows were compared with the AI Lab source data for the same models and matched at the displayed precision (only the last digit of a few rounded cost values differs in formatting). See [data provenance and validation](../../DATA_VALIDATION.md).
 
 ## Data dictionary
 
@@ -27,6 +35,6 @@ Costs are approximate and reflect the source's pricing assumptions. These are ag
 
 ## Earlier partial extract
 
-[2026-12-10-selected-results.csv](2026-12-10-selected-results.csv) is a legacy eight-row extract with different metrics from an indexed English leaderboard. It is not directly comparable with the model summary above and could not be independently revalidated during this update. Prefer the December 7 model summary for current repository use; do not combine the two datasets.
+[2026-12-10-selected-results.csv](2026-12-10-selected-results.csv) is a legacy eight-row extract with different metrics from an indexed English leaderboard. It is not directly comparable with the model summary above and could not be independently revalidated during this update. Prefer the latest dated model summary for current repository use; do not combine it with this extract.
 
 No internal prompts, code or execution traces are distributed here.
