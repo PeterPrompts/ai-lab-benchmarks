@@ -1,6 +1,14 @@
 # AI coding benchmark
 
-## December 12, 2026 snapshot (current)
+## December 18, 2026 snapshot (current)
+
+- [Model summary CSV](2026-12-18-model-summary.csv): all 59 rows of the published aggregate model table, exported on 2026-12-18 from the AI Lab source data behind the live leaderboard.
+- Primary source: https://prompts.sk/ai-lab/models.html
+- Change since December 12: three new models – Mistral 5 Flash (Mistral, preview, released 2026-12-17; 5 of 5 outputs functional on the first attempt, chess perft 6 of 6), Mistral 5 Nano (Mistral, preview, released 2026-12-17; 2 of 5) and DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14; 3 of 5).
+
+The source reports five tasks and 300 outputs, of which 216 were functional on the first attempt (72%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 56 models with a chess perft result, 36 passed all six checks.
+
+## December 12, 2026 snapshot (previous)
 
 - [Model summary CSV](2026-12-12-model-summary.csv): all 56 rows of the published aggregate model table, exported on 2026-12-12 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html
@@ -8,7 +16,7 @@
 
 The source reports five tasks and 285 outputs, of which 206 were functional on the first attempt (72%, rounded). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 53 models with a chess perft result, 33 passed all six checks.
 
-## December 7, 2026 snapshot (previous)
+## December 7, 2026 snapshot (earlier)
 
 - [Model summary CSV](2026-12-07-model-summary.csv): all 55 rows of the published aggregate model table, retrieved on 2026-12-10.
 - Primary source: https://prompts.sk/ai-lab/

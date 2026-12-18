@@ -6,7 +6,7 @@ type: dataset
 authors:
   - family-names: "Petruš"
     given-names: "Peter"
-    affiliation: "Prompts, s. r. o."
+    affiliation: "Prompts s. r. o."
 repository-code: "https://github.com/PeterPrompts/ai-lab-benchmarks"
 url: "https://prompts.sk/ai-lab/"
 keywords:

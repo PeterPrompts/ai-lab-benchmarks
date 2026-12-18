@@ -1,7 +1,7 @@
 
 # Copyright and Usage Notice
 
-Copyright © 2026 Prompts, s. r. o.
+Copyright © 2026 Prompts s. r. o.
 
 ## Repository Scope
 

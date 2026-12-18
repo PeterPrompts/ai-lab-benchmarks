@@ -2,7 +2,7 @@
 
 Independent AI Model Benchmarks & Applied AI Research
 
-Prompts AI Lab is an AI evaluation initiative by Prompts, s. r. o., focused on practical AI model capabilities, real-world performance, reliability, generation costs and output quality.
+Prompts AI Lab is an AI evaluation initiative by Prompts s. r. o., focused on practical AI model capabilities, real-world performance, reliability, generation costs and output quality.
 
 **Live benchmark:** https://prompts.sk/ai-lab/
 
@@ -10,12 +10,12 @@ Prompts AI Lab is an AI evaluation initiative by Prompts, s. r. o., focused on p
 
 | Benchmark | Snapshot | Models | Tasks | Outputs | Results |
 | --- | --- | ---: | ---: | ---: | --- |
-| Code | 2026-12-12 | 56 | 5 | 285 | [Model summary CSV](benchmarks/code/2026-12-12-model-summary.csv) · [earlier snapshot 2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) |
+| Code | 2026-12-18 | 59 | 5 | 300 | [Model summary CSV](benchmarks/code/2026-12-18-model-summary.csv) · earlier snapshots [2026-12-12](benchmarks/code/2026-12-12-model-summary.csv), [2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) |
 | Images | 2026-12-10 | 13 | 10 | 130 | [Leaderboard CSV](benchmarks/images/2026-12-10-leaderboard.csv) |
 
 ### AI Coding Benchmark
 
-Models complete common zero-shot tasks. The December 12 snapshot reports 206 of 285 outputs functional on the first attempt (72%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
+Models complete common zero-shot tasks. The December 18 snapshot reports 216 of 300 outputs functional on the first attempt (72%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
 
 - [Benchmark documentation and data definitions](benchmarks/code/README.md)
 - [Live interactive benchmark](https://prompts.sk/ai-lab/)
@@ -48,7 +48,7 @@ Benchmark results represent specific model versions, tasks and evaluation condit
 
 ## About Prompts
 
-Prompts, s. r. o. is a Slovak technology company focused on applied artificial intelligence, AI consulting, automation and digital solutions.
+Prompts s. r. o. is a Slovak technology company focused on applied artificial intelligence, AI consulting, automation and digital solutions.
 
 Website: https://prompts.sk  
 Hugging Face: [Prompts organization profile](https://huggingface.co/prompts-sk)  
@@ -56,6 +56,6 @@ Contact: info@prompts.sk
 
 ## Copyright
 
-Copyright (c) 2026 Prompts, s. r. o.
+Copyright (c) 2026 Prompts s. r. o.
 
 No general open-source or open-data license is granted. Third-party model outputs and materials may be subject to their respective terms and rights. See [NOTICE.md](NOTICE.md).

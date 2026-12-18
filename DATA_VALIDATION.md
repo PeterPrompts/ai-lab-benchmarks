@@ -1,12 +1,13 @@
 # Data provenance and validation
 
-Last review: 2026-12-12.
+Last review: 2026-12-18.
 
 This repository contains dated, aggregate benchmark snapshots. It is not a complete reproduction package or a live API.
 
 | Snapshot | Source | Validation status |
 | --- | --- | --- |
 | [Images, 2026-12-10](benchmarks/images/2026-12-10-leaderboard.csv) | [Published aggregate table](https://prompts.sk/ai-lab/images.html?sort=score) | All 13 model rows cross-checked against the published table; no discrepancies found. |
+| [Code, 2026-12-18](benchmarks/code/2026-12-18-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard. The same export run for the 2026-12-12 date reproduced all 56 rows of that snapshot exactly. |
 | [Code, 2026-12-12](benchmarks/code/2026-12-12-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard; all 56 rows checked against the leaderboard at the displayed precision. |
 | [Code, 2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) | [AI Lab](https://prompts.sk/ai-lab/) | Internal consistency checked on 2026-12-10; on 2026-12-12 all 55 rows matched the AI Lab source data for the same models at the displayed precision (rounding of a few cost values differs only in the last digit). |
 | [Earlier Code extract](benchmarks/code/2026-12-10-selected-results.csv) | [English model leaderboard](https://prompts.sk/en/ai-lab/models.html) | Legacy partial extract; source revalidation pending. Not recommended for combined analysis. |
@@ -18,6 +19,13 @@ This repository contains dated, aggregate benchmark snapshots. It is not a compl
 - 130 returned images from 130 requests; 10 tasks per model.
 - Sum of displayed model-level total costs: USD 7.19.
 - Release dates are source-reported rather than independently confirmed with model providers.
+
+## Code checks (2026-12-18)
+
+- 59 unique model rows and consistent CSV structure.
+- Sum of output counts: 300; first-attempt functional outputs: 216 (72.0%).
+- 56 models have a chess perft result; 36 of them passed all six checks.
+- The 56 rows shared with the 2026-12-12 snapshot are identical apart from the date column; three rows are new.
 
 ## Code checks (2026-12-12)
 
