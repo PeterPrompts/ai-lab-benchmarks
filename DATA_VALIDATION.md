@@ -23,7 +23,7 @@ This repository contains dated, aggregate benchmark snapshots. It is not a compl
 ## Code checks (2026-12-18)
 
 - 59 unique model rows and consistent CSV structure.
-- Sum of output counts: 300; first-attempt functional outputs: 216 (72.0%).
+- Sum of output counts: 300; first-attempt functional outputs: 215 (71.67%, rounded to 72%).
 - 56 models have a chess perft result; 36 of them passed all six checks.
 - The 56 rows shared with the 2026-12-12 snapshot are identical apart from the date column; three rows are new.
 

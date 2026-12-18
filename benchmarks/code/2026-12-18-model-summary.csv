@@ -9,7 +9,6 @@ snapshot_date,model,provider,functional_first_attempt,outputs,avg_technical_scor
 2026-12-18,Qwen4 Max,Alibaba,5,5,96,84,6,6,0.26
 2026-12-18,Grok 4.6,xAI,5,5,86,81,6,6,0.37
 2026-12-18,Kimi K3.1 Pro,Moonshot AI,5,5,97,79,6,6,0.59
-2026-12-18,Mistral 5 Flash,Mistral,5,5,97,86,6,6,0.052
 2026-12-18,DeepSeek V4.1 Flash 0910,DeepSeek,5,5,96,85,6,6,0.049
 2026-12-18,Claude Opus 5.5,Anthropic,4,5,92,75,6,6,3.57
 2026-12-18,GPT-6.2 Astra,OpenAI,4,5,96,75,6,6,0.48
@@ -17,6 +16,7 @@ snapshot_date,model,provider,functional_first_attempt,outputs,avg_technical_scor
 2026-12-18,Claude Sonnet 5.5,Anthropic,4,5,93,69,6,6,1.62
 2026-12-18,GPT-6.2 Sol,OpenAI,4,5,94,66,6,6,0.19
 2026-12-18,Gemini 4 Carbon,Google,4,5,97,83,6,6,0.55
+2026-12-18,Mistral 5 Flash,Mistral,4,5,97,86,6,6,0.052
 2026-12-18,GPT-5.5,OpenAI,4,5,92,68,6,6,0.41
 2026-12-18,Gemini 4 Argon,Google,4,5,90,74,6,6,0.34
 2026-12-18,GPT-6.1 Terra,OpenAI,4,5,93,64,6,6,0.069

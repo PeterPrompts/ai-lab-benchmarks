@@ -2,8 +2,8 @@
 
 ## 2026-12-18 — Code snapshot update
 
-- Added the Code model summary dated 2026-12-18: 59 models, 216 functional outputs / 300 total.
-- New models: Mistral 5 Flash (Mistral, preview, released 2026-12-17) – 5 of 5 outputs functional on the first attempt, chess perft 6 of 6; Mistral 5 Nano (Mistral, preview, released 2026-12-17) – 2 of 5; DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14) – 3 of 5.
+- Added the Code model summary dated 2026-12-18: 59 models, 215 functional outputs / 300 total.
+- New models: Mistral 5 Flash (Mistral, preview, released 2026-12-17) – 4 of 5 outputs functional on the first attempt, chess perft 6 of 6; Mistral 5 Nano (Mistral, preview, released 2026-12-17) – 2 of 5; DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14) – 3 of 5.
 - Kept the 2026-12-12 and 2026-12-07 snapshots unchanged; the export reproduced all 56 rows of the 2026-12-12 snapshot.
 - Updated the README tables and data validation notes.
 

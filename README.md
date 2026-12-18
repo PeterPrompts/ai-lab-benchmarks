@@ -15,7 +15,7 @@ Prompts AI Lab is an AI evaluation initiative by Prompts s. r. o., focused on pr
 
 ### AI Coding Benchmark
 
-Models complete common zero-shot tasks. The December 18 snapshot reports 216 of 300 outputs functional on the first attempt (72%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
+Models complete common zero-shot tasks. The December 18 snapshot reports 215 of 300 outputs functional on the first attempt (72%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
 
 - [Benchmark documentation and data definitions](benchmarks/code/README.md)
 - [Live interactive benchmark](https://prompts.sk/ai-lab/)
