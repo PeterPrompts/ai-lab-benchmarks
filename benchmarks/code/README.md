@@ -2,11 +2,11 @@
 
 ## December 18, 2026 snapshot (current)
 
-- [Model summary CSV](2026-12-18-model-summary.csv): all 59 rows of the published aggregate model table, exported on 2026-12-18 from the AI Lab source data behind the live leaderboard.
+- [Model summary CSV](2026-12-18-model-summary.csv): all 62 rows of the published aggregate model table, exported on 2026-12-18 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html
-- Change since December 12: three new models – Mistral 5 Flash (Mistral, preview, released 2026-12-17; 4 of 5 outputs functional on the first attempt – its New York map shows no landmarks or labels and was reclassified as broken; chess perft 6 of 6), Mistral 5 Nano (Mistral, preview, released 2026-12-17; 2 of 5) and DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14; 3 of 5).
+- Change since December 12: three new models – Mistral 5 Flash (Mistral, preview, released 2026-12-17; 4 of 5 outputs functional on the first attempt – its New York map shows no landmarks or labels and was reclassified as broken; chess perft 6 of 6), Mistral 5 Nano (Mistral, preview, released 2026-12-17; 2 of 5) and DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14; 3 of 5). Added later the same day: NVIDIA Nemotron 3.5 Super VL, Nemotron 3 Ultra and Nemotron 3.5 Lightning (run through OpenRouter on a full-precision BF16 provider, as NVIDIA has no endpoint of its own there) – 0 of 5 outputs functional on the first attempt each.
 
-The source reports five tasks and 300 outputs, of which 215 were functional on the first attempt (72%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 56 models with a chess perft result, 36 passed all six checks.
+The source reports five tasks and 315 outputs, of which 215 were functional on the first attempt (68%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 58 models with a chess perft result, 36 passed all six checks. Technical and UX averages are empty for a model with no working original output.
 
 ## December 12, 2026 snapshot (previous)
 

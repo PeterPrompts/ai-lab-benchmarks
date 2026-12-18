@@ -2,11 +2,12 @@
 
 ## 2026-12-18 — Code snapshot update
 
-- Added the Code model summary dated 2026-12-18: 59 models, 215 functional outputs / 300 total.
+- Added the Code model summary dated 2026-12-18: 62 models, 215 functional outputs / 315 total.
 - New models: Mistral 5 Flash (Mistral, preview, released 2026-12-17) – 4 of 5 outputs functional on the first attempt, chess perft 6 of 6; Mistral 5 Nano (Mistral, preview, released 2026-12-17) – 2 of 5; DeepSeek V4.1 Flash 1214 (DeepSeek, released 2026-12-14) – 3 of 5.
 - Kept the 2026-12-12 and 2026-12-07 snapshots unchanged; the export reproduced all 56 rows of the 2026-12-12 snapshot.
 - Updated the README tables and data validation notes.
 - Same-day correction: the Mistral 5 Flash New York map (no landmarks or labels ever drawn) was reclassified as broken after review, so the snapshot counts 215 functional outputs instead of 216 and Mistral 5 Flash 4 of 5.
+- Same-day addition: NVIDIA Nemotron 3.5 Super VL, Nemotron 3 Ultra and Nemotron 3.5 Lightning (OpenRouter, pinned to a full-precision BF16 provider) – 0 of 5 outputs functional on the first attempt each; the snapshot now has 62 models and 315 outputs.
 
 ## 2026-12-12 — Code snapshot update
 

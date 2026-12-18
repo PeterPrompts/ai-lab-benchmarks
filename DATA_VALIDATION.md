@@ -22,10 +22,11 @@ This repository contains dated, aggregate benchmark snapshots. It is not a compl
 
 ## Code checks (2026-12-18)
 
-- 59 unique model rows and consistent CSV structure.
-- Sum of output counts: 300; first-attempt functional outputs: 215 (71.67%, rounded to 72%).
-- 56 models have a chess perft result; 36 of them passed all six checks.
-- The 56 rows shared with the 2026-12-12 snapshot are identical apart from the date column; three rows are new.
+- 62 unique model rows and consistent CSV structure.
+- Sum of output counts: 315; first-attempt functional outputs: 215 (68.25%, rounded to 68%).
+- 58 models have a chess perft result; 36 of them passed all six checks.
+- The three NVIDIA Nemotron rows have no functional first-attempt output, so their technical and UX averages are empty (these are measured on working originals only); Nemotron 3.5 Lightning returned no chess code, so its perft values are empty too.
+- The 56 rows shared with the 2026-12-12 snapshot are identical apart from the date column; three rows were new at first publication; the three NVIDIA Nemotron rows were added later the same day.
 
 ## Code checks (2026-12-12)
 
