@@ -1,6 +1,15 @@
 # AI coding benchmark
 
-## December 18, 2026 snapshot (current)
+## December 21, 2026 snapshot (current)
+
+- [Model summary CSV](2026-12-21-model-summary.csv): all 64 rows of the published aggregate model table, exported on 2026-12-21 from the AI Lab source data behind the live leaderboard.
+- Primary source: https://prompts.sk/ai-lab/models.html
+- Change since December 18: two new models, Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, both released 2026-12-21, run in Claude Code) – 5 of 5 outputs functional on the first attempt and chess perft 6 of 6 each.
+- Cost revision: The estimated costs of Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 were recalculated from the run transcripts. The earlier estimate assumed that about 90% of all reported tokens were output, which also counted the tool's own instructions and missed answers dropped at the output limit. Average cost per output in USD: Fable 5.2 6.09 → 4.39, Opus 5.5 3.57 → 3.89, Sonnet 5.5 1.62 → 1.25, Haiku 5.5 0.091 → 0.10. The prices per token did not change. Earlier snapshots keep the original values.
+
+The source reports five tasks and 325 outputs, of which 225 were functional on the first attempt (69%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 60 models with a chess perft result, 38 passed all six checks.
+
+## December 18, 2026 snapshot (previous)
 
 - [Model summary CSV](2026-12-18-model-summary.csv): all 62 rows of the published aggregate model table, exported on 2026-12-18 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html
@@ -8,7 +17,7 @@
 
 The source reports five tasks and 315 outputs, of which 215 were functional on the first attempt (68%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 58 models with a chess perft result, 36 passed all six checks.
 
-## December 12, 2026 snapshot (previous)
+## December 12, 2026 snapshot (earlier)
 
 - [Model summary CSV](2026-12-12-model-summary.csv): all 56 rows of the published aggregate model table, exported on 2026-12-12 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html

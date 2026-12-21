@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21 — Code snapshot update
+
+- Added the Code model summary dated 2026-12-21: 64 models, 225 functional outputs / 325 total.
+- New models: Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic, released 2026-12-21) – 5 of 5 outputs functional on the first attempt, chess perft 6 of 6 each.
+- The estimated costs of Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5 were recalculated from the run transcripts. The earlier estimate assumed that about 90% of all reported tokens were output, which also counted the tool's own instructions and missed answers dropped at the output limit. Average cost per output in USD: Fable 5.2 6.09 → 4.39, Opus 5.5 3.57 → 3.89, Sonnet 5.5 1.62 → 1.25, Haiku 5.5 0.091 → 0.10. The prices per token did not change. Earlier snapshots keep the original values.
+- Kept the 2026-12-18, 2026-12-12 and 2026-12-07 snapshots unchanged; 58 of the 62 shared rows are identical to 2026-12-18.
+- Updated the README tables and data validation notes.
+
 ## 2026-12-18 — Code snapshot update
 
 - Added the Code model summary dated 2026-12-18: 62 models, 215 functional outputs / 315 total.
