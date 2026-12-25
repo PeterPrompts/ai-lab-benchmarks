@@ -1,6 +1,15 @@
 # AI coding benchmark
 
-## December 21, 2026 snapshot (current)
+## December 25, 2026 snapshot (current)
+
+- [Model summary CSV](2026-12-25-model-summary.csv): all 67 rows of the published aggregate model table, exported on 2026-12-25 from the AI Lab source data behind the live leaderboard.
+- Primary source: https://prompts.sk/ai-lab/models.html
+- Change since December 21: three new models, all run through OpenRouter on the maker's own endpoint – Kimi K3.2 Flash (Moonshot AI, released 2026-12-22) – 2 of 5 outputs functional on the first attempt, chess perft 6 of 6; Muse Ember 1.1 (Meta, released 2026-12-08) – 2 of 5, chess perft 6 of 6; Hy4.1 flash (Tencent, released 2026-12-24) – 3 of 5, no chess result.
+- Two answers ended at the output limit and contain no complete file: the New York map of Kimi K3.2 Flash (300,000 tokens) and the chess game of Hy4.1 flash (65,536 tokens). Both count as not functional.
+
+The source reports five tasks and 340 outputs, of which 232 were functional on the first attempt (68%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 62 models with a chess perft result, 40 passed all six checks.
+
+## December 21, 2026 snapshot (previous)
 
 - [Model summary CSV](2026-12-21-model-summary.csv): all 64 rows of the published aggregate model table, exported on 2026-12-21 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html
@@ -9,7 +18,7 @@
 
 The source reports five tasks and 325 outputs, of which 225 were functional on the first attempt (69%). The CSV row totals reconcile to both counts. One model has ten outputs rather than five (Step 5), as shown in the source. Of the 60 models with a chess perft result, 38 passed all six checks.
 
-## December 18, 2026 snapshot (previous)
+## December 18, 2026 snapshot (earlier)
 
 - [Model summary CSV](2026-12-18-model-summary.csv): all 62 rows of the published aggregate model table, exported on 2026-12-18 from the AI Lab source data behind the live leaderboard.
 - Primary source: https://prompts.sk/ai-lab/models.html

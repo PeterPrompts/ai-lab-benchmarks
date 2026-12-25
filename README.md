@@ -10,12 +10,12 @@ Prompts AI Lab is an AI evaluation initiative by Prompts s. r. o., focused on pr
 
 | Benchmark | Snapshot | Models | Tasks | Outputs | Results |
 | --- | --- | ---: | ---: | ---: | --- |
-| Code | 2026-12-21 | 64 | 5 | 325 | [Model summary CSV](benchmarks/code/2026-12-21-model-summary.csv) · earlier snapshots [2026-12-18](benchmarks/code/2026-12-18-model-summary.csv), [2026-12-12](benchmarks/code/2026-12-12-model-summary.csv), [2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) |
+| Code | 2026-12-25 | 67 | 5 | 340 | [Model summary CSV](benchmarks/code/2026-12-25-model-summary.csv) · earlier snapshots [2026-12-21](benchmarks/code/2026-12-21-model-summary.csv), [2026-12-18](benchmarks/code/2026-12-18-model-summary.csv), [2026-12-12](benchmarks/code/2026-12-12-model-summary.csv), [2026-12-07](benchmarks/code/2026-12-07-model-summary.csv) |
 | Images | 2026-12-10 | 13 | 10 | 130 | [Leaderboard CSV](benchmarks/images/2026-12-10-leaderboard.csv) |
 
 ### AI Coding Benchmark
 
-Models complete common zero-shot tasks. The December 21 snapshot reports 225 of 325 outputs functional on the first attempt (69%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
+Models complete common zero-shot tasks. The December 25 snapshot reports 232 of 340 outputs functional on the first attempt (68%). Results include functional outcomes, technical and UX measurements, chess perft results and estimated generation costs.
 
 - [Benchmark documentation and data definitions](benchmarks/code/README.md)
 - [Live interactive benchmark](https://prompts.sk/ai-lab/)

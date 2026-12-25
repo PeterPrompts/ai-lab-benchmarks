@@ -1,12 +1,13 @@
 # Data provenance and validation
 
-Last review: 2026-12-21.
+Last review: 2026-12-25.
 
 This repository contains dated, aggregate benchmark snapshots. It is not a complete reproduction package or a live API.
 
 | Snapshot | Source | Validation status |
 | --- | --- | --- |
 | [Images, 2026-12-10](benchmarks/images/2026-12-10-leaderboard.csv) | [Published aggregate table](https://prompts.sk/ai-lab/images.html?sort=score) | All 13 model rows cross-checked against the published table; no discrepancies found. |
+| [Code, 2026-12-25](benchmarks/code/2026-12-25-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard and compared with the 2026-12-21 snapshot; the only change is three new models. |
 | [Code, 2026-12-21](benchmarks/code/2026-12-21-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard and compared with the 2026-12-18 snapshot; the only changes are two new models and four revised cost estimates. |
 | [Code, 2026-12-18](benchmarks/code/2026-12-18-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard. The same export run for the 2026-12-12 date reproduced all 56 rows of that snapshot exactly. |
 | [Code, 2026-12-12](benchmarks/code/2026-12-12-model-summary.csv) | [AI Lab model leaderboard](https://prompts.sk/ai-lab/models.html) | Exported from the AI Lab source data behind the published leaderboard; all 56 rows checked against the leaderboard at the displayed precision. |
@@ -20,6 +21,15 @@ This repository contains dated, aggregate benchmark snapshots. It is not a compl
 - 130 returned images from 130 requests; 10 tasks per model.
 - Sum of displayed model-level total costs: USD 7.19.
 - Release dates are source-reported rather than independently confirmed with model providers.
+
+## Code checks (2026-12-25)
+
+- 67 unique model rows and consistent CSV structure.
+- Sum of output counts: 340; first-attempt functional outputs: 232 (68.24%, rounded to 68%).
+- 62 models have a chess perft result; 40 of them passed all six checks.
+- The 64 rows shared with the 2026-12-21 snapshot are identical apart from the date column.
+- Two answers ended at the output limit and contain no complete file: the New York map of Kimi K3.2 Flash (300,000 tokens) and the chess game of Hy4.1 flash (65,536 tokens). Both count as not functional; their cost is included in the average cost per output. Hy4.1 flash therefore has no perft values.
+- The perft result covers move generation only: the chess outputs of Kimi K3.2 Flash and Muse Ember 1.1 passed it, but neither page was playable on the first attempt.
 
 ## Code checks (2026-12-21)
 

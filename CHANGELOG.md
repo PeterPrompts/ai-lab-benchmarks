@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-25 — Code snapshot update
+
+- Added the Code model summary dated 2026-12-25: 67 models, 232 functional outputs / 340 total.
+- New models, all run through OpenRouter on the maker's own endpoint: Kimi K3.2 Flash (Moonshot AI, released 2026-12-22) – 2 of 5 outputs functional on the first attempt, chess perft 6 of 6; Muse Ember 1.1 (Meta, released 2026-12-08) – 2 of 5, chess perft 6 of 6; Hy4.1 flash (Tencent, released 2026-12-24) – 3 of 5, no chess result.
+- Two answers ended at the output limit and contain no complete file: the New York map of Kimi K3.2 Flash (300,000 tokens) and the chess game of Hy4.1 flash (65,536 tokens). Both count as not functional.
+- Kept all earlier snapshots unchanged; all 64 shared rows are identical to 2026-12-21.
+- Updated the README tables and data validation notes.
+
 ## 2026-12-21 — Code snapshot update
 
 - Added the Code model summary dated 2026-12-21: 64 models, 225 functional outputs / 325 total.
